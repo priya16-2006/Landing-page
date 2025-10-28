@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D'AMORE RAZ Perfumes</title>
+    <link rel="stylesheet" href="wostyle.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="nav-left">
+            <span class="menu-icon">☰</span>
+            <span class="nav-item">Menu</span>
+            <span class="nav-item">Search</span>
+        </div>
+
+        <div class="logo">D'AMORE RAZ</div>
+
+        <div class="nav-right">
+            <span class="nav-item">Call Us</span>
+            <span class="icon">👤</span>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <img src="women intro.png" alt="Perfume Intro" class="fit-image">
+    </section>
+
+    <!-- PRODUCT GRID -->
+    <section class="product-grid">
+
+        <div class="card">
+            <div class="rating-badge">⭐ 5.0</div>
+            <div class="card-slider">
+                <img src="1.png" alt="Perfume 1">
+                <img src="2.png" alt="">
+                <img src="3.png" alt="">
+            </div>
+            <div class="card-info">
+                <p class="product-name">PARTY SMART</p>
+                <p class="product-price">From Rs. 1,129.00</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="rating-badge">⭐ 4.8</div>
+            <div class="card-slider">
+                <img src="1.png" alt="Perfume 2">
+                <img src="2.png" alt="">
+                <img src="3.png" alt="">
+            </div>
+            <div class="card-info">
+                <p class="product-name">SUMMER BLOOM</p>
+                <p class="product-price">From Rs. 999.00</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="rating-badge">⭐ 5.0</div>
+            <div class="card-slider">
+                <img src="1.png" alt="Perfume 3">
+                <img src="2.png" alt="">
+                <img src="3.png" alt="">
+            </div>
+            <div class="card-info">
+                <p class="product-name">MIDNIGHT RUSH</p>
+                <p class="product-price">From Rs. 1,299.00</p>
+            </div>
+        </div>
+
+    </section>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
